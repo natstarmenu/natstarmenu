@@ -20,7 +20,7 @@ Technical Founder, Etoile Foundry, Inc.
 ### ✧ Building ✧
 
 - [SievePage](https://getsieve.page): a shareable workflow platform for creator commissions
-- [Temerity](https://temerity.io): a research program to test the security of controls over what AI systems learn from people's work, starting with creative work
+- [Temerity](https://temerity.io): a security research program to test controls over what AI systems learn from people's work, starting with creative work
 - Proof of human work
 - Bot and AI-scraper protection for artists
 
