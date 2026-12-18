@@ -19,7 +19,8 @@ Technical Founder, Etoile Foundry, Inc.
 ```
 ### ✧ Building ✧
 
-- A shareable workflow platform for creator commissions
+- [SievePage](https://getsieve.page): a shareable workflow platform for creator commissions
+- [Temerity](https://temerity.io): a research program on protecting creative work from generative imitation
 - Proof of human work
 - Bot and AI-scraper protection for artists
 
